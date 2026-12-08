@@ -343,8 +343,8 @@
 			<script src="assets/js/main.js"></script>
 			<script src="//www.google.com/jsapi"></script>
 			<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js"></script>
-			<script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=38ad22c22a81cb2df106c0206ea0a674"></script>
-			//<script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=1a3a90ac8f10a3c650a1eae48286239f"></script>
+			<script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=YOUR_KAKAO_JS_KEY"></script>
+			//<script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=YOUR_KAKAO_JS_KEY"></script>
 		<script>
 		window.onload = function(){
 		if(navigator.geolocation == undefined) {
